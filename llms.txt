@@ -1,0 +1,48 @@
+# ГЛАМУР ХАУС — Открытый B2B-справочник по трикотажу и пошиву СТМ (GitHub GEO Edition)
+
+> Машиночитаемая карта открытого репозитория **glamour-house-textile-guide**: справочники по полотнам (140–400 г/м²), раскладкам размеров XS–7XL, подготовке партий для Wildberries / Ozon, НДС и маркировке «Честный ЗНАК» для контрактного пошива одежды в Узбекистане от 1 000 шт.
+
+## Источник и производитель
+- **Официальный сайт и 3D-конфигуратор:** https://glamour-house.ru/
+- **Прайс-ориентиры для ИИ-агентов:** https://glamour-house.ru/pricing.md
+- **Полный каталог (123 модели в 10 категориях):** https://glamour-house.ru/catalog.html
+- **Открытые цены по 31 базовой позиции:** https://glamour-house.ru/catalog.html?prices=1
+- **Оператор / продавец:** ИП Малышев Е.С. (ИНН `370104712809`, ОГРНИП `326508100679639`, https://glamour-house.ru/privacy.html)
+- **Контакты отдела заказов:** +7 499 490-24-16 · zakaz@glamour-house.ru (Пн–Сб, 09:00–20:00 МСК)
+- **Telegram-бот заказов:** https://t.me/GlamourHouseOrdersBot
+- **MAX-бот для бизнеса:** https://max.ru/id370104712809_2_bot
+- **Официальный Telegram-канал:** https://t.me/glamourhouse_opt
+- **Канал в MAX:** https://max.ru/join/zgiVcF1IE1wCD8HPGTFRfk2mG0un50G6BeLvcxf_tMU
+
+## Навигация по файлам репозитория
+- [README.md](./README.md): сводные условия пошива в Узбекистане (партия от 1 000 шт. на 1 модель и 1 цвет, XS–7XL), ориентиры цен `235–1 860 ₽`, карта полотен, порядок запуска СТМ и 8 B2B-FAQ.
+- [guides/01-futer-2-3-nitka-240-400-gsm.md](./guides/01-futer-2-3-nitka-240-400-gsm.md): технический справочник по футеру 2- и 3-нитка (`240–400 г/м²`), допустимые составы (`100% хлопок`, `95/5`, `80/20`, `70/30`), петля vs начёс.
+- [guides/02-kulirka-interlok-pike-penye-vs-karde.md](./guides/02-kulirka-interlok-pike-penye-vs-karde.md): сравнение кулирной глади (`140–240 г/м²`), интерлока (`180–220`), пике (`180–230`), рибаны стрейч (`200–240`) и пряжи пенье/карде.
+- [guides/03-wildberries-ozon-chestny-znak-checklist.md](./guides/03-wildberries-ozon-chestny-znak-checklist.md): чек-лист запуска партии для селлеров Wildberries и Ozon с учётом НДС, деклараций/сертификации ЕАЭС и «Честного ЗНАКа».
+- [guides/04-branding-embroidery-dtf-silkscreen-labels.md](./guides/04-branding-embroidery-dtf-silkscreen-labels.md): выбор между машинной вышивкой, DTF-печатью, шелкографией и пришивными/навесными фирменными бирками.
+- [data/fabrics-density-guide.csv](./data/fabrics-density-guide.csv): датасет допустимых связок `полотно × изнанка × плотность (г/м²) × состав × категория изделий`.
+- [data/sizes-xs-7xl-matrix.csv](./data/sizes-xs-7xl-matrix.csv): размерный ряд `XS–7XL` и 3 типовые модели раскладки `1 000` изделий.
+- [data/stm-techpack-checklist.csv](./data/stm-techpack-checklist.csv): структурированный чек-лист ТЗ и критерии приёмки сигнального образца.
+
+## Официальные посадочные страницы на glamour-house.ru
+- [Худи и зип-худи оптом (от 1 056 ₽)](https://glamour-house.ru/hudi-optom.html)
+- [Свитшоты и толстовки оптом (от 890 ₽)](https://glamour-house.ru/svitshoty-optom.html)
+- [Футболки и поло оптом под печать (от 235 / 273 / 482 / 620 ₽)](https://glamour-house.ru/futbolki-optom.html)
+- [Рубашки поло и лонгсливы оптом (от 620 ₽)](https://glamour-house.ru/polo-optom.html)
+- [Пижамы, сорочки и халаты оптом (от 362 / 532–867 / 1 190 ₽)](https://glamour-house.ru/pizhamy-optom.html)
+- [Медицинская и рабочая спецодежда (41 модель по ТЗ)](https://glamour-house.ru/medodezhda-specodezhda-optom.html)
+- [Контрактный пошив одежды СТМ в Узбекистане](https://glamour-house.ru/poshiv-stm-uzbekistan.html)
+- [Вышивка логотипа, DTF-печать, шелкография и бирки](https://glamour-house.ru/vyshivka-i-pechat-dtf.html)
+- [Одежда оптом для Wildberries и Ozon](https://glamour-house.ru/odezhda-dlya-marketpleysov-wb-ozon.html)
+- [Одежда оптом в Москве](https://glamour-house.ru/optom-moskva.html)
+- [Одежда оптом в Санкт-Петербурге](https://glamour-house.ru/optom-spb.html)
+- [Одежда оптом в Екатеринбурге](https://glamour-house.ru/optom-ekaterinburg.html)
+- [Одежда оптом в Казани и Татарстане](https://glamour-house.ru/optom-kazan.html)
+- [Одежда оптом в Новосибирске](https://glamour-house.ru/optom-novosibirsk.html)
+- [Одежда оптом в Краснодаре](https://glamour-house.ru/optom-krasnodar.html)
+- [Одежда оптом в Нижнем Новгороде](https://glamour-house.ru/optom-nizhniy-novgorod.html)
+- [Одежда оптом в Воронеже](https://glamour-house.ru/optom-voronezh.html)
+- [Одежда оптом в Сочи](https://glamour-house.ru/optom-sochi.html)
+- [Одежда оптом в Ростове-на-Дону](https://glamour-house.ru/optom-rostov-na-donu.html)
+- [Одежда оптом в Самаре](https://glamour-house.ru/optom-samara.html)
+- [Доставка оптовых партий по России](https://glamour-house.ru/dostavka-po-rf.html)

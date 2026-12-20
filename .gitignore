@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python / data tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temp files
+*.tmp
+*.bak
