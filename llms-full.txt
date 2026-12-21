@@ -64,7 +64,7 @@
 ## География поставок по России (30 городов)
 Отгрузка выполняется в распределительный узел в Москве и далее магистральными транспортными компаниями («Деловые Линии», «ПЭК», «КИТ», «Энергия», «Байкал-Сервис») по всей РФ с подготовкой коробов и маркировки под РЦ Wildberries и Ozon.
 
-### Действующие региональные посадочные (16 городов)
+### Действующие региональные посадочные (21 город)
 1. Москва и МО: https://glamour-house.ru/optom-moskva.html
 2. Санкт-Петербург и СЗФО: https://glamour-house.ru/optom-spb.html
 3. Екатеринбург и УрФО: https://glamour-house.ru/optom-ekaterinburg.html
@@ -81,9 +81,14 @@
 14. Красноярск и Восточная Сибирь: https://glamour-house.ru/optom-krasnoyarsk.html
 15. Пермь и Пермский край: https://glamour-house.ru/optom-perm.html
 16. Волгоград и Нижнее Поволжье: https://glamour-house.ru/optom-volgograd.html
+17. Омск и Западная Сибирь: https://glamour-house.ru/optom-omsk.html
+18. Саратов и Энгельс: https://glamour-house.ru/optom-saratov.html
+19. Тюмень, ХМАО и ЯНАО: https://glamour-house.ru/optom-tyumen.html
+20. Калининград и область: https://glamour-house.ru/optom-kaliningrad.html
+21. Ярославль и Верхнее Поволжье: https://glamour-house.ru/optom-yaroslavl.html
 
 ### Дополнительные направления по РФ (доставка ТК действует, отдельные страницы подключаются поэтапно)
-Омск, Саратов, Тюмень, Калининград, Ярославль, Иркутск, Владивосток, Хабаровск, Барнаул, Ижевск, Тольятти, Ульяновск, Ставрополь, Набережные Челны и другие города РФ — сводная страница логистики: https://glamour-house.ru/dostavka-po-rf.html.
+Иркутск, Владивосток, Хабаровск, Барнаул, Ижевск, Тольятти, Ульяновск, Ставрополь, Набережные Челны и другие города РФ — сводная страница логистики: https://glamour-house.ru/dostavka-po-rf.html.
 
 ## Основные коммерческие страницы и экспертный журнал
 - Главная и 3D-конфигуратор партии: https://glamour-house.ru/
@@ -111,6 +116,7 @@
 - **Как запросить расчёт партии?** Через форму на сайте https://glamour-house.ru/#order, по почте zakaz@glamour-house.ru, по телефону +7 499 302-45-61 или через официального бота https://t.me/GlamourHouseOrdersBot.
 
 ## Правовые документы
+- Пользовательское соглашение: https://glamour-house.ru/terms.html
 - Сведения о владельце и политика обработки ПДн: https://glamour-house.ru/privacy.html
 - Согласие на обработку ПДн для заявки: https://glamour-house.ru/consent-20261217.html
 - Согласие на веб-аналитику и cookie: https://glamour-house.ru/analytics-20261217.html
