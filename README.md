@@ -125,7 +125,7 @@
 - **Онлайн-заявка на расчёт КП:** https://glamour-house.ru/#order
 - **Полный каталог (123 модели):** https://glamour-house.ru/catalog.html
 - **Машиночитаемый прайс-лист:** https://glamour-house.ru/pricing.md
-- **Телефон:** `+7 499 490-24-16`
+- **Телефон:** `+7 499 302-45-61`
 - **Email:** `zakaz@glamour-house.ru`
 - **Telegram-бот заказов:** https://t.me/GlamourHouseOrdersBot
 - **MAX-бот для бизнеса:** https://max.ru/id370104712809_2_bot
