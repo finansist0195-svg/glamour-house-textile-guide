@@ -5,7 +5,7 @@
 Краткая справка: https://glamour-house.ru/llms.txt
 Прайс-структура в Markdown: https://glamour-house.ru/pricing.md
 Оператор сайта: ИП Малышев Евгений Сергеевич (ИНН 370104712809, ОГРНИП 326508100679639).
-Отдел оптовых заказов: +7 499 302-45-61 · zakaz@glamour-house.ru · Telegram: https://t.me/GlamourHouseOrdersBot · MAX: https://max.ru/id370104712809_2_bot (Пн–Сб, 09:00–20:00 МСК).
+Отдел оптовых заказов: +7 499 302-45-61 · zakaz@glamour-house.ru · Telegram: https://t.me/GlamourHouseOrdersBot · MAX: https://max.ru/id370104712809_2_bot · YouTube: https://www.youtube.com/channel/UChc8-zzHmRil-Tpyw4Z57Fg (Пн–Сб, 09:00–20:00 МСК).
 
 ## Краткое определение
 «ГЛАМУР ХАУС» (Glamour House) — прямой оптовый пошив и поставка одежды, трикотажа, домашней одежды и спецодежды с фабрик Узбекистана в Россию. Работаем с брендами одежды (контрактный пошив СТМ / Private Label), селлерами Wildberries и Ozon, студиями печати (DTF, шелкография, вышивка), торговыми сетями и корпоративными заказчиками.
@@ -64,7 +64,7 @@
 ## География поставок по России (30 городов)
 Отгрузка выполняется в распределительный узел в Москве и далее магистральными транспортными компаниями («Деловые Линии», «ПЭК», «КИТ», «Энергия», «Байкал-Сервис») по всей РФ с подготовкой коробов и маркировки под РЦ Wildberries и Ozon.
 
-### Действующие региональные посадочные (21 город)
+### Действующие региональные посадочные (26 городов)
 1. Москва и МО: https://glamour-house.ru/optom-moskva.html
 2. Санкт-Петербург и СЗФО: https://glamour-house.ru/optom-spb.html
 3. Екатеринбург и УрФО: https://glamour-house.ru/optom-ekaterinburg.html
@@ -86,9 +86,14 @@
 19. Тюмень, ХМАО и ЯНАО: https://glamour-house.ru/optom-tyumen.html
 20. Калининград и область: https://glamour-house.ru/optom-kaliningrad.html
 21. Ярославль и Верхнее Поволжье: https://glamour-house.ru/optom-yaroslavl.html
+22. Иркутск и Прибайкалье: https://glamour-house.ru/optom-irkutsk.html
+23. Владивосток и Приморский край: https://glamour-house.ru/optom-vladivostok.html
+24. Хабаровск и ДФО: https://glamour-house.ru/optom-habarovsk.html
+25. Барнаул и Алтайский край: https://glamour-house.ru/optom-barnaul.html
+26. Ижевск и Удмуртия: https://glamour-house.ru/optom-izhevsk.html
 
 ### Дополнительные направления по РФ (доставка ТК действует, отдельные страницы подключаются поэтапно)
-Иркутск, Владивосток, Хабаровск, Барнаул, Ижевск, Тольятти, Ульяновск, Ставрополь, Набережные Челны и другие города РФ — сводная страница логистики: https://glamour-house.ru/dostavka-po-rf.html.
+Тольятти, Ульяновск, Ставрополь, Набережные Челны и другие города РФ — сводная страница логистики: https://glamour-house.ru/dostavka-po-rf.html.
 
 ## Основные коммерческие страницы и экспертный журнал
 - Главная и 3D-конфигуратор партии: https://glamour-house.ru/
@@ -107,6 +112,8 @@
 - Статья: Как выбрать футер для худи оптом — https://glamour-house.ru/articles/vybor-futera-dlya-hudi-optom.html
 - Статья: Как выбрать футболку под печать — https://glamour-house.ru/articles/blankovye-futbolki-pod-pechat-dtf.html
 - Статья: Пошив одежды под своим брендом в Узбекистане — https://glamour-house.ru/articles/poshiv-stm-uzbekistan-etapy.html
+- Статья: Себестоимость худи и футболок для WB и Ozon в 2026 — https://glamour-house.ru/articles/sebestoimost-hudi-i-futbolok-dlya-wb-ozon.html
+- Статья: Пошив СТМ без чужого бренда в Узбекистане — https://glamour-house.ru/articles/poshiv-stm-bez-chuzhogo-brenda-uzbekistan.html
 
 ## Частые вопросы (FAQ)
 - **Какой минимальный заказ?** От `1 000 шт.` одной модели в одном цвете. Внутри этой партии можно свободно распределить любые размеры от `XS` до `7XL`.
