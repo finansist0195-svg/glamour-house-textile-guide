@@ -38,6 +38,10 @@
 - Одежда оптом в Хабаровске: https://glamour-house.ru/optom-habarovsk.html
 - Одежда оптом в Барнауле: https://glamour-house.ru/optom-barnaul.html
 - Одежда оптом в Ижевске: https://glamour-house.ru/optom-izhevsk.html
+- Одежда оптом в Тольятти: https://glamour-house.ru/optom-tolyatti.html
+- Одежда оптом в Ульяновске: https://glamour-house.ru/optom-ulyanovsk.html
+- Одежда оптом в Ставрополе: https://glamour-house.ru/optom-stavropol.html
+- Одежда оптом в Набережных Челнах: https://glamour-house.ru/optom-naberezhnye-chelny.html
 - Доставка партий по России: https://glamour-house.ru/dostavka-po-rf.html
 
 ## Верхний трикотаж (футер 2-нитка и 3-нитка, 240–400 г/м²)

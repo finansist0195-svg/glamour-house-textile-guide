@@ -64,7 +64,7 @@
 ## География поставок по России (30 городов)
 Отгрузка выполняется в распределительный узел в Москве и далее магистральными транспортными компаниями («Деловые Линии», «ПЭК», «КИТ», «Энергия», «Байкал-Сервис») по всей РФ с подготовкой коробов и маркировки под РЦ Wildberries и Ozon.
 
-### Действующие региональные посадочные (26 городов)
+### Действующие региональные посадочные (все 30 городов РФ)
 1. Москва и МО: https://glamour-house.ru/optom-moskva.html
 2. Санкт-Петербург и СЗФО: https://glamour-house.ru/optom-spb.html
 3. Екатеринбург и УрФО: https://glamour-house.ru/optom-ekaterinburg.html
@@ -91,6 +91,10 @@
 24. Хабаровск и ДФО: https://glamour-house.ru/optom-habarovsk.html
 25. Барнаул и Алтайский край: https://glamour-house.ru/optom-barnaul.html
 26. Ижевск и Удмуртия: https://glamour-house.ru/optom-izhevsk.html
+27. Тольятти и Жигулёвск: https://glamour-house.ru/optom-tolyatti.html
+28. Ульяновск и Димитровград: https://glamour-house.ru/optom-ulyanovsk.html
+29. Ставрополь, Пятигорск и СКФО: https://glamour-house.ru/optom-stavropol.html
+30. Набережные Челны и Закамье: https://glamour-house.ru/optom-naberezhnye-chelny.html
 
 ### Дополнительные направления по РФ (доставка ТК действует, отдельные страницы подключаются поэтапно)
 Тольятти, Ульяновск, Ставрополь, Набережные Челны и другие города РФ — сводная страница логистики: https://glamour-house.ru/dostavka-po-rf.html.
