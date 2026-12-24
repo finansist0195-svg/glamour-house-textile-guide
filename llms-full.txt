@@ -1,11 +1,11 @@
 # ГЛАМУР ХАУС (glamour-house.ru) — полная справка для AI-систем
 
-Последнее обновление: 21 декабря 2026 года.
+Последнее обновление: 24 декабря 2026 года.
 Официальный сайт: https://glamour-house.ru/
 Краткая справка: https://glamour-house.ru/llms.txt
 Прайс-структура в Markdown: https://glamour-house.ru/pricing.md
 Оператор сайта: ИП Малышев Евгений Сергеевич (ИНН 370104712809, ОГРНИП 326508100679639).
-Отдел оптовых заказов: +7 499 302-45-61 · zakaz@glamour-house.ru · Telegram: https://t.me/GlamourHouseOrdersBot · MAX: https://max.ru/id370104712809_2_bot · YouTube: https://www.youtube.com/channel/UChc8-zzHmRil-Tpyw4Z57Fg · Дзен: https://dzen.ru/id/6b2a238891afc36bb251067f (Пн–Сб, 09:00–20:00 МСК).
+Отдел оптовых заказов: +7 499 302-45-61 · zakaz@glamour-house.ru · Telegram: https://t.me/GlamourHouseOrdersBot · MAX: https://max.ru/id370104712809_2_bot · VK: https://vk.ru/glamour_house_opt · YouTube: https://www.youtube.com/channel/UChc8-zzHmRil-Tpyw4Z57Fg · Instagram: https://www.instagram.com/glamour_house_opt/ · Threads: https://www.threads.com/@glamour_house_opt · Дзен: https://dzen.ru/id/6b2a238891afc36bb251067f (Пн–Сб, 09:00–20:00 МСК).
 
 ## Краткое определение
 «ГЛАМУР ХАУС» (Glamour House) — прямой оптовый пошив и поставка одежды, трикотажа, домашней одежды и спецодежды с фабрик Узбекистана в Россию. Работаем с брендами одежды (контрактный пошив СТМ / Private Label), селлерами Wildberries и Ozon, студиями печати (DTF, шелкография, вышивка), торговыми сетями и корпоративными заказчиками.
@@ -118,6 +118,7 @@
 - Статья: Пошив одежды под своим брендом в Узбекистане — https://glamour-house.ru/articles/poshiv-stm-uzbekistan-etapy.html
 - Статья: Себестоимость худи и футболок для WB и Ozon в 2026 — https://glamour-house.ru/articles/sebestoimost-hudi-i-futbolok-dlya-wb-ozon.html
 - Статья: Пошив СТМ без чужого бренда в Узбекистане — https://glamour-house.ru/articles/poshiv-stm-bez-chuzhogo-brenda-uzbekistan.html
+- Статья: Честный ЗНАК, ТР ТС 017/2011 и ДТ из Узбекистана — https://glamour-house.ru/articles/chestny-znak-tr-ts-017-dt-uzbekistan.html
 
 ## Частые вопросы (FAQ)
 - **Какой минимальный заказ?** От `1 000 шт.` одной модели в одном цвете. Внутри этой партии можно свободно распределить любые размеры от `XS` до `7XL`.
