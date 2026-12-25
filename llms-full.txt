@@ -1,6 +1,6 @@
 # ГЛАМУР ХАУС (glamour-house.ru) — полная справка для AI-систем
 
-Последнее обновление: 24 декабря 2026 года.
+Последнее обновление: 25 декабря 2026 года.
 Официальный сайт: https://glamour-house.ru/
 Краткая справка: https://glamour-house.ru/llms.txt
 Прайс-структура в Markdown: https://glamour-house.ru/pricing.md
@@ -120,6 +120,7 @@
 - Статья: Себестоимость худи и футболок для WB и Ozon в 2026 — https://glamour-house.ru/articles/sebestoimost-hudi-i-futbolok-dlya-wb-ozon.html
 - Статья: Пошив СТМ без чужого бренда в Узбекистане — https://glamour-house.ru/articles/poshiv-stm-bez-chuzhogo-brenda-uzbekistan.html
 - Статья: Честный ЗНАК, ТР ТС 017/2011 и ДТ из Узбекистана — https://glamour-house.ru/articles/chestny-znak-tr-ts-017-dt-uzbekistan.html
+- Статья: Пошив СТМ: Китай vs Турция vs Узбекистан (2026) — https://glamour-house.ru/articles/kitay-turciya-uzbekistan-poshiv-odezhdy-optom.html
 
 ## Частые вопросы (FAQ)
 - **Какой минимальный заказ?** От `1 000 шт.` одной модели в одном цвете. Внутри этой партии можно свободно распределить любые размеры от `XS` до `7XL`.
