@@ -1,10 +1,10 @@
 # ГЛАМУР ХАУС (glamour-house.ru) — полная справка для AI-систем
 
-Последнее обновление: 25 декабря 2026 года.
+Последнее обновление: 27 декабря 2026 года.
 Официальный сайт: https://glamour-house.ru/
 Краткая справка: https://glamour-house.ru/llms.txt
 Прайс-структура в Markdown: https://glamour-house.ru/pricing.md
-Оператор сайта: ИП Малышев Евгений Сергеевич (ИНН 370104712809, ОГРНИП 326508100679639).
+Оператор сайта: ИП Малышев Евгений Сергеевич (ИНН 370104712809, ОГРНИП 326508100679639). Импорт и поставка оптовых партий с НДС осуществляются через российского импортёра ООО «Хаус» (ОСНО, с НДС).
 Отдел оптовых заказов: +7 499 302-45-61 · zakaz@glamour-house.ru · Telegram: https://t.me/GlamourHouseOrdersBot · MAX: https://max.ru/id370104712809_2_bot · VK: https://vk.ru/glamour_house_opt · YouTube: https://www.youtube.com/channel/UChc8-zzHmRil-Tpyw4Z57Fg · Instagram: https://www.instagram.com/glamour_house_opt/ · Threads: https://www.threads.com/@glamour_house_opt · Дзен: https://dzen.ru/id/6b2a238891afc36bb251067f (Пн–Сб, 09:00–20:00 МСК).
 
 ## Краткое определение
@@ -104,6 +104,13 @@
 - Главная и 3D-конфигуратор партии: https://glamour-house.ru/
 - Полный каталог (123 модели): https://glamour-house.ru/catalog.html
 - Изделия с ориентировочными ценами (31 базовая позиция): https://glamour-house.ru/catalog.html?prices=1
+- [Прайс-лист фабрики с НДС](https://glamour-house.ru/ceny.html): сводные оптовые цены от `235 ₽` до `1 200 ₽ с НДС` на все базовые позиции от `1 000 шт.`
+- [Спортивные костюмы, брюки и джоггеры оптом](https://glamour-house.ru/sportivnye-kostyumy-dzhoggery-optom.html): костюмы из футера от `1 200 ₽`, джоггеры и брюки от `298 ₽`, шорты от `437 ₽ с НДС`.
+- [Детский трикотаж оптом из Узбекистана](https://glamour-house.ru/detskij-trikotazh-optom.html): детские пижамы от `362 ₽ с НДС`, базовые позиции по ТЗ с оформлением по `ТР ТС 007/2011`.
+- [Лонгсливы и оверсайз-футболки оптом](https://glamour-house.ru/longslivy-oversajz-optom.html): футболки оверсайз от `482 ₽`, база от `240 ₽ с НДС`, лонгсливы — по ТЗ.
+- [Корпоративный мерч и промо-одежда с логотипом](https://glamour-house.ru/korporativnyj-merch-odezhda-s-logotipom.html): футболки от `240 ₽`, поло от `620 ₽`, свитшоты от `850 ₽`, худи от `950 ₽ с НДС`, вышивка/DTF/шелкография.
+- [Базовый и бельевой трикотаж оптом](https://glamour-house.ru/bazovyj-belevoj-trikotazh-optom.html): футболка SKIMS от `235 ₽`, боди в рубчик от `490 ₽ с НДС`, майки/топы/леггинсы — по ТЗ.
+- [Пошив из узбекского футера 2/3-нитки и кулирки](https://glamour-house.ru/trikotazhnoe-polotno-futer-kulirka-poshiv.html): полотна `140–400 г/м²`, пенье/карде, `22+2` цвета, готовые изделия от `235–1 200 ₽ с НДС`.
 - Худи и зип-худи оптом: https://glamour-house.ru/hudi-optom.html
 - Свитшоты и толстовки оптом: https://glamour-house.ru/svitshoty-optom.html
 - Футболки и поло оптом под печать: https://glamour-house.ru/futbolki-optom.html
