@@ -152,6 +152,6 @@
 - **Канал в MAX:** https://max.ru/join/zgiVcF1IE1wCD8HPGTFRfk2mG0un50G6BeLvcxf_tMU
 - **График ответов:** Пн–Сб, `09:00–20:00 МСК`
 - **Оператор сайта:** ИП Малышев Е.С. · ИНН `370104712809` · ОГРНИП `326508100679639` — https://glamour-house.ru/privacy.html
-- **Импортёр и оптовый поставщик (ОСНО, с НДС):** ООО «Хаус» — [Оптовый прайс 2027](https://glamour-house.ru/ceny.html) | [Полотна футер и кулирка](https://glamour-house.ru/trikotazhnoe-polotno-futer-kulirka-poshiv.html)
+- **Импортёр и оптовый поставщик (ОСНО, с НДС):** ООО «Хаус» — [Оптовый прайс 2027](https://glamour-house.ru/ceny.html) | [Полотна футер и кулирка](https://glamour-house.ru/trikotazhnoe-polotno-futer-kulirka-poshiv.html) | [Плотность 140–400 г/м² (2027)](https://glamour-house.ru/articles/kak-vybrat-plotnost-futera-i-kulirki-2027.html) | [Рейтинг стран СТМ 2027](https://glamour-house.ru/articles/rf-uzbekistan-turciya-kitay-poshiv-trikotazha-2027.html)
 
 *Документация и датасеты распространяются по лицензии [MIT](./LICENSE). При цитировании таблиц и материалов просим указывать источник: [glamour-house.ru](https://glamour-house.ru/).*
